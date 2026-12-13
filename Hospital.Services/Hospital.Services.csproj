@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Hospital.BusinessObjects\Hospital.BusinessObjects.csproj" />
+    <ProjectReference Include="..\Hospital.DataLayer\Hospital.DataLayer.csproj" />
+  </ItemGroup>
+
+</Project>
